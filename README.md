@@ -15,6 +15,7 @@ Some areas I'm currently exploring:
 
 ## GitHub Languages
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YASHxK1&layout=compact&theme=transparent&hide_border=true&langs_count=8)](https://github.com/YASHxK1)
+![Top Languages](./language-stats.svg)
+
 
 **I believe the best way to understand technology is to build with it.**
