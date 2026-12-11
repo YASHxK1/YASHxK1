@@ -13,4 +13,8 @@ Some areas I'm currently exploring:
 - **Developer Infrastructure:** APIs, distributed systems, networking, and deployment architectures.
 - **Research & Experimentation:** Exploring new approaches to making software and AI systems faster, more efficient, and more useful.
 
+## GitHub Languages
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YASHxK1&layout=compact&theme=transparent&hide_border=true&langs_count=8)](https://github.com/YASHxK1)
+
 **I believe the best way to understand technology is to build with it.**
